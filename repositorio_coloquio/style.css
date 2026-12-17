@@ -1,0 +1,40 @@
+body {
+  background: #fafafa;
+  color: #222;
+}
+
+#hero {
+  background: #fff3e6;
+}
+
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+}
+
+.form-adorn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.form-adorn-end {
+  flex-direction: row-reverse;
+}
+
+.form-adorn-text {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.form-ghost {
+  border: 0;
+  outline: 0;
+  background: none;
+  width: 100%;
+}
+
+footer {
+  background: #222;
+  color: #fff;
+}
